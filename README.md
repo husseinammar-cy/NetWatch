@@ -297,3 +297,13 @@ MIT License — حر الاستخدام والتعديل مع ذكر المصد�
 **[husseinammr](https://github.com/husseinammr)**
 
 </div>
+
+
+<!-- author-footer -->
+---
+
+<div align="center">
+
+**Developed by [Hussein Ammar](https://github.com/husseinammr)** · حسين عمار
+
+</div>
