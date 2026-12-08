@@ -294,7 +294,7 @@ MIT License — حر الاستخدام والتعديل مع ذكر المصد�
 
 صُنع بـ ❤️ لأغراض تعليمية في مجال الأمن السيبراني
 
-**[husseinammr](https://github.com/husseinammr)**
+**[husseinammar-cy](https://github.com/husseinammar-cy)**
 
 </div>
 
@@ -304,6 +304,6 @@ MIT License — حر الاستخدام والتعديل مع ذكر المصد�
 
 <div align="center">
 
-**Developed by [Hussein Ammar](https://github.com/husseinammr)** · حسين عمار
+**Developed by [Hussein Ammar](https://github.com/husseinammar-cy)** · حسين عمار
 
 </div>
